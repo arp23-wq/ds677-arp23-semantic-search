@@ -3,6 +3,7 @@
 > **Approved claim:** "I claim that the sentence-embedding model all-MiniLM-L6-v2 finds relevant documents more accurately than a BM25 keyword-search baseline on the SciFact dataset (measured by nDCG@10), and I will identify the types of queries where the advantage disappears."
 
 **DS 677 Deep Learning, Fall 2026 · Model Review and Demo track · Individual project**
+
 Author: Anjali Panchal (arp23)
 
 - **Report (PDF):** `report/` *(link added when final)*
