@@ -1,0 +1,5 @@
+sentence-transformers
+datasets
+rank-bm25
+numpy
+matplotlib
