@@ -1,0 +1,13 @@
+{
+  "num_documents": 5183,
+  "num_test_queries": 300,
+  "bm25_best_k1": 1.5,
+  "bm25_best_b": 0.75,
+  "bm25_default_ndcg10": 0.6548541953601923,
+  "bm25_tuned_ndcg10": 0.6522849449944166,
+  "model_ndcg10": 0.6450816521455776,
+  "published_model_ndcg10": 0.645,
+  "model_wins": 71,
+  "bm25_wins": 71,
+  "ties": 158
+}

@@ -1,0 +1,23 @@
+{
+  "rate": 0.3,
+  "runs": [
+    {
+      "seed": 0,
+      "bm25_ndcg10": 0.5579949362543197,
+      "model_ndcg10": 0.5744186738934561,
+      "example_query": "0-dimensional biomaterials show inducitve properties."
+    },
+    {
+      "seed": 1,
+      "bm25_ndcg10": 0.5653378414674924,
+      "model_ndcg10": 0.5571704362390317,
+      "example_query": "0-idmensional biomaterails show inductive porperties."
+    },
+    {
+      "seed": 2,
+      "bm25_ndcg10": 0.5648940004060726,
+      "model_ndcg10": 0.5618286118451133,
+      "example_query": "0-dimensional biomaterials sohw inductive properties."
+    }
+  ]
+}

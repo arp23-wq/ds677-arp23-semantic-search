@@ -1,0 +1,6 @@
+group,count,bm25_mean,model_mean,difference,model_wins,bm25_wins
+all queries,300,0.6523,0.6451,-0.0072,71,71
+with numbers,114,0.6775,0.6709,-0.0066,23,23
+without numbers,186,0.6368,0.6293,-0.0076,48,48
+short (<=10 words),124,0.6482,0.6312,-0.017,30,35
+long (>10 words),176,0.6552,0.6548,-0.0003,41,36
