@@ -6,8 +6,8 @@
 
 Author: Anjali Panchal (arp23)
 
-- **Report (PDF):** `report/` *(link added when final)*
-- **Video presentation:** *(link added when final)*
+- **Report (PDF):** [DS677_Report_Anjali_Panchal.pdf](report/DS677_Report_Anjali_Panchal.pdf)
+- **Video presentation:** [Watch the video on Zoom](https://njit-edu.zoom.us/rec/share/W9QQQQNaf1Xb82Ip6MbxtE3oYJsk_jGvi9kJKxz8OHd-XKcROBbR1Gs7ITRSbL4m.isyDiIevNOIFEUc0?startTime=1797859342000)
 - **Model:** [sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 - **Dataset:** [mteb/scifact](https://huggingface.co/datasets/mteb/scifact)
 
